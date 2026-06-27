@@ -1,0 +1,6 @@
+# 不排除预测结果
+*.csv
+!结果数据集.csv
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
